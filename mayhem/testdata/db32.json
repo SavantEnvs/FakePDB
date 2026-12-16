@@ -1,0 +1,10 @@
+{"general":{"filename":"sample32.dll","architecture":"x86","bitness":32},
+ "pe":{"image_datetime":1600000000,"image_size":12288,"pdb_age":3,"pdb_guid":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16]},
+ "segments":[{"align":4096,"bitness":32,"name":".text","rva_start":4096,"rva_end":8192,"permission":"rx","selector":1,"type":"CODE"},
+             {"align":4096,"bitness":32,"name":".data","rva_start":8192,"rva_end":12288,"permission":"rw","selector":2,"type":"DATA"}],
+ "exports":[{"ordinal":1,"rva":4096,"name":"fakepdb_add"},{"ordinal":2,"rva":4112,"name":"fakepdb_mul"}],
+ "functions":[{"name":"fakepdb_add","start_rva":4096,"is_public":true,"is_autonamed":false,
+               "labels":[{"offset":4,"name":"add_loop","is_public":false,"is_autonamed":false}]},
+              {"name":"fakepdb_mul","start_rva":4112,"is_public":true,"is_autonamed":false,"labels":[]},
+              {"name":"sub_1020","start_rva":4128,"is_public":false,"is_autonamed":true,"labels":[]}],
+ "names":[{"rva":8192,"name":"fakepdb_data","is_public":true,"is_func":false}]}

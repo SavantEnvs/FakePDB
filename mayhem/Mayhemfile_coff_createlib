@@ -1,0 +1,11 @@
+project: savantenvs/FakePDB
+target: coff_createlib
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/coff_createlib/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_coff_createlib
+    libfuzzer: true
+    timeout: 5

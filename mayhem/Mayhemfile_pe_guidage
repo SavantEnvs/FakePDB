@@ -1,0 +1,11 @@
+project: savantenvs/FakePDB
+target: pe_guidage
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/pe_guidage/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_pe_guidage
+    libfuzzer: true
+    timeout: 5

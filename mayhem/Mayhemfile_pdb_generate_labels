@@ -1,0 +1,11 @@
+project: savantenvs/FakePDB
+target: pdb_generate_labels
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/pdb_generate_labels/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_pdb_generate_labels
+    libfuzzer: true
+    timeout: 5
